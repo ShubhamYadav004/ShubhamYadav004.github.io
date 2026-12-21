@@ -1,0 +1,8 @@
+{
+  "name":"Shubham Yadav — QA Automation Engineer",
+  "short_name":"Shubham Yadav",
+  "description":"QA portfolio with projects, experience, skills, and a local assistant.",
+  "display":"standalone","start_url":"./","scope":"./",
+  "theme_color":"#09090a","background_color":"#09090a",
+  "icons":[{"src":"icon-192.png","type":"image/png","sizes":"192x192"},{"src":"icon-512.png","type":"image/png","sizes":"512x512"}]
+}

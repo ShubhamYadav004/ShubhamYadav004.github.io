@@ -1,0 +1,10 @@
+{
+  "orderId": "ORD-1042",
+  "currency": "INR",
+  "status": "paid",
+  "items": [
+    { "name": "Desk mat", "qty": 1, "price": 1200 },
+    { "name": "Cable clips", "qty": 2, "price": 150 }
+  ],
+  "total": 1500
+}
